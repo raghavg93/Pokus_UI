@@ -1,0 +1,107 @@
+.call-screen {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: radial-gradient(circle at 50% 30%, #2e1065 0%, #0f0518 60%, #000000 100%);
+    padding: 60px 32px 60px;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    position: relative;
+}
+
+.call-info-top-left {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: auto;
+}
+
+.status-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+.time-row {
+    font-size: 13px;
+    font-weight: 500;
+    opacity: 0.8;
+    margin-bottom: 8px;
+}
+
+.initials-row {
+    font-size: 14px;
+    font-weight: 600;
+    opacity: 0.9;
+}
+
+.call-info-top-left h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 4px 0 2px;
+    letter-spacing: -0.5px;
+}
+
+.status-text {
+    font-size: 15px;
+    font-weight: 500;
+    opacity: 0.9;
+}
+
+.call-center-content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 100px;
+}
+
+.transcription-text {
+    font-size: 18px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.9);
+    text-align: left;
+    max-width: 280px;
+}
+
+.call-controls-bottom {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    align-items: center;
+}
+
+.control-circle {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: white;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.control-square {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    /* Slightly rounded square */
+    background: white;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.control-circle:active,
+.control-square:active {
+    transform: scale(0.95);
+}

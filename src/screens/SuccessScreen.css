@@ -1,0 +1,183 @@
+.success-screen {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-void);
+    padding: 40px 24px;
+    position: relative;
+}
+
+.success-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.success-icon {
+    margin-bottom: 24px;
+    animation: scaleIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.success-screen h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    text-align: center;
+    color: var(--text-primary);
+}
+
+.success-subtitle {
+    color: var(--text-secondary);
+    font-size: 16px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.receipt-card {
+    background: white;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 24px;
+    padding: 24px;
+    width: 100%;
+    margin-bottom: 32px;
+    animation: slideUp 0.5s 0.2s backwards;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+.receipt-header {
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    padding-bottom: 12px;
+}
+
+.receipt-header h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.receipt-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.receipt-row:last-child {
+    margin-bottom: 0;
+}
+
+.row-icon {
+    width: 36px;
+    height: 36px;
+    background: rgba(124, 58, 237, 0.05);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--accent-glow);
+}
+
+.row-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.label {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.value {
+    font-size: 14px;
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+.loop-status {
+    width: 100%;
+    text-align: center;
+    animation: fadeIn 0.5s 0.5s backwards;
+}
+
+.loop-status p {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+}
+
+.loop-status strong {
+    color: #22c55e;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 4px;
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 100%;
+    height: 100%;
+    background: #22c55e;
+    animation: fillProgress 1s ease-out;
+}
+
+.done-btn {
+    background: var(--primary-gradient);
+    border: none;
+    border-radius: 16px;
+    padding: 16px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(139, 92, 246, 0.3);
+    transition: transform 0.2s;
+    animation: fadeIn 0.5s 0.8s backwards;
+}
+
+.done-btn:active {
+    transform: scale(0.98);
+}
+
+@keyframes scaleIn {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fillProgress {
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 100%;
+    }
+}

@@ -1,0 +1,104 @@
+.setup-first-screen {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-void);
+    padding: 60px 24px 40px;
+}
+
+.setup-header {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.setup-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 12px;
+}
+
+.setup-header p {
+    font-size: 16px;
+    color: var(--text-secondary);
+}
+
+.templates-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1;
+}
+
+.template-card {
+    background: white;
+    border-radius: 24px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    transition: all 0.2s;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+}
+
+.template-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+.template-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.template-card.orange .template-icon {
+    background: rgba(249, 115, 22, 0.1);
+    color: #f97316;
+}
+
+.template-card.green .template-icon {
+    background: rgba(34, 197, 94, 0.1);
+    color: #22c55e;
+}
+
+.template-card.blue .template-icon {
+    background: rgba(59, 130, 246, 0.1);
+    color: #3b82f6;
+}
+
+.template-info {
+    flex: 1;
+}
+
+.template-info h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.template-info p {
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.template-arrow {
+    color: var(--text-tertiary);
+}
+
+.skip-link {
+    background: none;
+    border: none;
+    color: var(--text-tertiary);
+    font-size: 14px;
+    cursor: pointer;
+    padding: 16px;
+    margin-top: 20px;
+}
